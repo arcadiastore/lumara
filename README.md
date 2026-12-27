@@ -17,3 +17,20 @@ python3 -m http.server 8000
 ```
 
 Lalu buka `http://localhost:8000`.
+
+## Database Online & Asset
+
+Server `server.py` menjalankan game, SQLite database, API, dan asset dalam satu port 8000.
+
+- Health: `/api/health`
+- Database Item: `/api/database/items`
+- Database Pet: `/api/database/pets`
+- Database Buff: `/api/database/buffs`
+- Database Debuff: `/api/database/debuffs`
+- Database Monster: `/api/database/monsters`
+- Database Job: `/api/database/jobs`
+- Database Title: `/api/database/titles`
+- Asset manifest: `/api/assets`
+- Player save: `POST /api/players`, `POST /api/players/<id>/save`
+
+Folder asset dipisah: `assets/characters`, `assets/npcs`, `assets/monsters`, `assets/pets`, `assets/mounts`, `assets/items`, `assets/ui`, `assets/environment`.

@@ -5957,5 +5957,28 @@ addChat("system","[System] Desa dan kota aman tanpa monster. Monster Seal level 
 
 requestAnimationFrame(frame);
 </script>
-</body>
+<script>
+(function(){
+  const badge=document.createElement('div');
+  badge.textContent='Database Online: menghubungkan...';
+  badge.style.cssText='position:fixed;left:10px;bottom:10px;z-index:99999;background:rgba(10,16,34,.88);color:#ffe9a8;border:1px solid #d9a441;border-radius:999px;padding:7px 12px;font:700 12px Arial;pointer-events:none';
+  document.addEventListener('DOMContentLoaded',()=>document.body.appendChild(badge));
+  let playerId=localStorage.getItem('lumara_player_id');
+  if(!playerId){playerId='player-'+Math.random().toString(36).slice(2,10);localStorage.setItem('lumara_player_id',playerId);}
+  async function sync(){
+    try{
+      const h=await fetch('/api/health').then(r=>r.json());
+      const dbs=await Promise.all(['items','pets','buffs','debuffs','monsters','jobs','titles'].map(n=>fetch('/api/database/'+n).then(r=>r.json())));
+      window.LUMARA_ONLINE_DB=Object.assign({},...dbs);
+      const assets=await fetch('/api/assets').then(r=>r.json());
+      window.LUMARA_ASSETS=assets.assets;
+      await fetch('/api/players',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:playerId,name:localStorage.getItem('lumara_name')||'Aurel',job:'Novice',level:1})});
+      const snapshot={}; for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i); if(k&&k.startsWith('lumara')) snapshot[k]=localStorage.getItem(k);}
+      await fetch('/api/players/'+playerId+'/save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({snapshot,saved_from:'web'})});
+      badge.textContent='Database Online: terhubung • '+window.LUMARA_ASSETS.length+' asset';
+    }catch(e){badge.textContent='Database Online: offline / mode lokal';}
+  }
+  window.addEventListener('load',()=>{sync(); setInterval(sync,30000);});
+})();
+</script></body>
 </html>

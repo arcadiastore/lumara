@@ -1,0 +1,338 @@
+[
+  {
+    "id": "characters_novice",
+    "category": "characters",
+    "name": "Novice",
+    "path": "assets/characters/novice.svg"
+  },
+  {
+    "id": "characters_warrior",
+    "category": "characters",
+    "name": "Warrior",
+    "path": "assets/characters/warrior.svg"
+  },
+  {
+    "id": "characters_knight",
+    "category": "characters",
+    "name": "Knight",
+    "path": "assets/characters/knight.svg"
+  },
+  {
+    "id": "characters_mage",
+    "category": "characters",
+    "name": "Mage",
+    "path": "assets/characters/mage.svg"
+  },
+  {
+    "id": "characters_assassin",
+    "category": "characters",
+    "name": "Assassin",
+    "path": "assets/characters/assassin.svg"
+  },
+  {
+    "id": "characters_archer",
+    "category": "characters",
+    "name": "Archer",
+    "path": "assets/characters/archer.svg"
+  },
+  {
+    "id": "characters_apostle",
+    "category": "characters",
+    "name": "Apostle",
+    "path": "assets/characters/apostle.svg"
+  },
+  {
+    "id": "npcs_tetua_mira",
+    "category": "npcs",
+    "name": "Tetua Mira",
+    "path": "assets/npcs/tetua_mira.svg"
+  },
+  {
+    "id": "npcs_master_rania",
+    "category": "npcs",
+    "name": "Master Rania",
+    "path": "assets/npcs/master_rania.svg"
+  },
+  {
+    "id": "npcs_pedagang",
+    "category": "npcs",
+    "name": "Pedagang",
+    "path": "assets/npcs/pedagang.svg"
+  },
+  {
+    "id": "npcs_peternak",
+    "category": "npcs",
+    "name": "Peternak",
+    "path": "assets/npcs/peternak.svg"
+  },
+  {
+    "id": "monsters_piya",
+    "category": "monsters",
+    "name": "Piya",
+    "path": "assets/monsters/piya.svg"
+  },
+  {
+    "id": "monsters_beanie",
+    "category": "monsters",
+    "name": "Beanie",
+    "path": "assets/monsters/beanie.svg"
+  },
+  {
+    "id": "monsters_mushroom_boy",
+    "category": "monsters",
+    "name": "Mushroom Boy",
+    "path": "assets/monsters/mushroom_boy.svg"
+  },
+  {
+    "id": "monsters_q",
+    "category": "monsters",
+    "name": "Q",
+    "path": "assets/monsters/q.svg"
+  },
+  {
+    "id": "monsters_moo_moo",
+    "category": "monsters",
+    "name": "Moo Moo",
+    "path": "assets/monsters/moo_moo.svg"
+  },
+  {
+    "id": "monsters_worm_o",
+    "category": "monsters",
+    "name": "Worm-O",
+    "path": "assets/monsters/worm_o.svg"
+  },
+  {
+    "id": "monsters_rascal_rabbit",
+    "category": "monsters",
+    "name": "Rascal Rabbit",
+    "path": "assets/monsters/rascal_rabbit.svg"
+  },
+  {
+    "id": "monsters_cranky_rooster",
+    "category": "monsters",
+    "name": "Cranky Rooster",
+    "path": "assets/monsters/cranky_rooster.svg"
+  },
+  {
+    "id": "monsters_red_plumber",
+    "category": "monsters",
+    "name": "Red Plumber",
+    "path": "assets/monsters/red_plumber.svg"
+  },
+  {
+    "id": "monsters_servant_mushroom",
+    "category": "monsters",
+    "name": "Servant Mushroom",
+    "path": "assets/monsters/servant_mushroom.svg"
+  },
+  {
+    "id": "monsters_treasure_chest",
+    "category": "monsters",
+    "name": "Treasure Chest",
+    "path": "assets/monsters/treasure_chest.svg"
+  },
+  {
+    "id": "monsters_knight_piya",
+    "category": "monsters",
+    "name": "Knight Piya",
+    "path": "assets/monsters/knight_piya.svg"
+  },
+  {
+    "id": "pets_mochi",
+    "category": "pets",
+    "name": "Mochi",
+    "path": "assets/pets/mochi.svg"
+  },
+  {
+    "id": "pets_bubu",
+    "category": "pets",
+    "name": "Bubu",
+    "path": "assets/pets/bubu.svg"
+  },
+  {
+    "id": "pets_nox",
+    "category": "pets",
+    "name": "Nox",
+    "path": "assets/pets/nox.svg"
+  },
+  {
+    "id": "pets_lumi",
+    "category": "pets",
+    "name": "Lumi",
+    "path": "assets/pets/lumi.svg"
+  },
+  {
+    "id": "pets_pipit",
+    "category": "pets",
+    "name": "Pipit",
+    "path": "assets/pets/pipit.svg"
+  },
+  {
+    "id": "pets_golem_mini",
+    "category": "pets",
+    "name": "Golem Mini",
+    "path": "assets/pets/golem_mini.svg"
+  },
+  {
+    "id": "pets_sylph",
+    "category": "pets",
+    "name": "Sylph",
+    "path": "assets/pets/sylph.svg"
+  },
+  {
+    "id": "mounts_sayap_lumeria",
+    "category": "mounts",
+    "name": "Sayap Lumeria",
+    "path": "assets/mounts/sayap_lumeria.svg"
+  },
+  {
+    "id": "mounts_poni_karavan",
+    "category": "mounts",
+    "name": "Poni Karavan",
+    "path": "assets/mounts/poni_karavan.svg"
+  },
+  {
+    "id": "mounts_kucing_ladang",
+    "category": "mounts",
+    "name": "Kucing Ladang",
+    "path": "assets/mounts/kucing_ladang.svg"
+  },
+  {
+    "id": "items_potion_hp_kecil",
+    "category": "items",
+    "name": "Potion HP Kecil",
+    "path": "assets/items/potion_hp_kecil.svg"
+  },
+  {
+    "id": "items_potion_mp_kecil",
+    "category": "items",
+    "name": "Potion MP Kecil",
+    "path": "assets/items/potion_mp_kecil.svg"
+  },
+  {
+    "id": "items_change_job",
+    "category": "items",
+    "name": "Change Job",
+    "path": "assets/items/change_job.svg"
+  },
+  {
+    "id": "items_exp_boost_2x",
+    "category": "items",
+    "name": "EXP Boost 2x",
+    "path": "assets/items/exp_boost_2x.svg"
+  },
+  {
+    "id": "items_pedang_latihan_warrior",
+    "category": "items",
+    "name": "Pedang Latihan Warrior",
+    "path": "assets/items/pedang_latihan_warrior.svg"
+  },
+  {
+    "id": "items_perisai_knight",
+    "category": "items",
+    "name": "Perisai Knight",
+    "path": "assets/items/perisai_knight.svg"
+  },
+  {
+    "id": "items_tongkat_mage",
+    "category": "items",
+    "name": "Tongkat Mage",
+    "path": "assets/items/tongkat_mage.svg"
+  },
+  {
+    "id": "items_dagger_assassin",
+    "category": "items",
+    "name": "Dagger Assassin",
+    "path": "assets/items/dagger_assassin.svg"
+  },
+  {
+    "id": "items_busur_archer",
+    "category": "items",
+    "name": "Busur Archer",
+    "path": "assets/items/busur_archer.svg"
+  },
+  {
+    "id": "items_mace_apostle",
+    "category": "items",
+    "name": "Mace Apostle",
+    "path": "assets/items/mace_apostle.svg"
+  },
+  {
+    "id": "items_cincin_angin",
+    "category": "items",
+    "name": "Cincin Angin",
+    "path": "assets/items/cincin_angin.svg"
+  },
+  {
+    "id": "items_kostum_mawar_kota",
+    "category": "items",
+    "name": "Kostum Mawar Kota",
+    "path": "assets/items/kostum_mawar_kota.svg"
+  },
+  {
+    "id": "ui_hp",
+    "category": "ui",
+    "name": "HP",
+    "path": "assets/ui/hp.svg"
+  },
+  {
+    "id": "ui_mp",
+    "category": "ui",
+    "name": "MP",
+    "path": "assets/ui/mp.svg"
+  },
+  {
+    "id": "ui_exp",
+    "category": "ui",
+    "name": "EXP",
+    "path": "assets/ui/exp.svg"
+  },
+  {
+    "id": "ui_quest",
+    "category": "ui",
+    "name": "Quest",
+    "path": "assets/ui/quest.svg"
+  },
+  {
+    "id": "ui_shop",
+    "category": "ui",
+    "name": "Shop",
+    "path": "assets/ui/shop.svg"
+  },
+  {
+    "id": "ui_gacha",
+    "category": "ui",
+    "name": "Gacha",
+    "path": "assets/ui/gacha.svg"
+  },
+  {
+    "id": "ui_title",
+    "category": "ui",
+    "name": "Title",
+    "path": "assets/ui/title.svg"
+  },
+  {
+    "id": "environment_desa_embunara",
+    "category": "environment",
+    "name": "Desa Embunara",
+    "path": "assets/environment/desa_embunara.svg"
+  },
+  {
+    "id": "environment_kota_lumeria",
+    "category": "environment",
+    "name": "Kota Lumeria",
+    "path": "assets/environment/kota_lumeria.svg"
+  },
+  {
+    "id": "environment_padang_piya",
+    "category": "environment",
+    "name": "Padang Piya",
+    "path": "assets/environment/padang_piya.svg"
+  },
+  {
+    "id": "environment_lentera_plaza",
+    "category": "environment",
+    "name": "Lentera Plaza",
+    "path": "assets/environment/lentera_plaza.svg"
+  }
+]

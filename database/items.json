@@ -1,0 +1,99 @@
+[
+  {
+    "id": "item_hp_small",
+    "name": "Potion HP Kecil",
+    "type": "consumable",
+    "rarity": "Common",
+    "price_gold": 40,
+    "effect": "HP +120"
+  },
+  {
+    "id": "item_mp_small",
+    "name": "Potion MP Kecil",
+    "type": "consumable",
+    "rarity": "Common",
+    "price_gold": 40,
+    "effect": "MP +80"
+  },
+  {
+    "id": "item_change_job",
+    "name": "Change Job",
+    "type": "premium",
+    "rarity": "Epic",
+    "price_gem": 12,
+    "effect": "Ganti job sekali"
+  },
+  {
+    "id": "item_exp_boost",
+    "name": "EXP Boost 2x",
+    "type": "premium",
+    "rarity": "Rare",
+    "price_gem": 5,
+    "effect": "EXP 2x 30 menit"
+  },
+  {
+    "id": "eq_warrior_sword",
+    "name": "Pedang Latihan Warrior",
+    "type": "equipment",
+    "job": "Warrior",
+    "slot": "weapon",
+    "atk": 18
+  },
+  {
+    "id": "eq_knight_shield",
+    "name": "Perisai Knight",
+    "type": "equipment",
+    "job": "Knight",
+    "slot": "weapon",
+    "def": 16
+  },
+  {
+    "id": "eq_mage_staff",
+    "name": "Tongkat Mage",
+    "type": "equipment",
+    "job": "Mage",
+    "slot": "weapon",
+    "matk": 20
+  },
+  {
+    "id": "eq_assassin_dagger",
+    "name": "Dagger Assassin",
+    "type": "equipment",
+    "job": "Assassin",
+    "slot": "weapon",
+    "atk": 16,
+    "crit": 8
+  },
+  {
+    "id": "eq_archer_bow",
+    "name": "Busur Archer",
+    "type": "equipment",
+    "job": "Archer",
+    "slot": "weapon",
+    "atk": 17,
+    "range": 500
+  },
+  {
+    "id": "eq_apostle_mace",
+    "name": "Mace Apostle",
+    "type": "equipment",
+    "job": "Apostle",
+    "slot": "weapon",
+    "matk": 15,
+    "range": 385
+  },
+  {
+    "id": "acc_ring_wind",
+    "name": "Cincin Angin",
+    "type": "accessory",
+    "job": "All",
+    "speed": 5
+  },
+  {
+    "id": "costume_rose_city",
+    "name": "Kostum Mawar Kota",
+    "type": "costume",
+    "rarity": "Rare",
+    "bonus": "HP +50"
+  }
+]

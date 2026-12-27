@@ -1,0 +1,98 @@
+[
+  {
+    "id": "mon_piya",
+    "name": "Piya",
+    "level": 1,
+    "hp": 60,
+    "exp": 12,
+    "drop": "Geranium"
+  },
+  {
+    "id": "mon_beanie",
+    "name": "Beanie",
+    "level": 2,
+    "hp": 80,
+    "exp": 16,
+    "drop": "Kacang Ajaib"
+  },
+  {
+    "id": "mon_mushroom_boy",
+    "name": "Mushroom Boy",
+    "level": 3,
+    "hp": 110,
+    "exp": 22,
+    "drop": "Jamur"
+  },
+  {
+    "id": "mon_q",
+    "name": "Q",
+    "level": 4,
+    "hp": 130,
+    "exp": 28,
+    "drop": "Bulu Salju"
+  },
+  {
+    "id": "mon_moo_moo",
+    "name": "Moo Moo",
+    "level": 5,
+    "hp": 170,
+    "exp": 36,
+    "drop": "Susu"
+  },
+  {
+    "id": "mon_worm-o",
+    "name": "Worm-O",
+    "level": 6,
+    "hp": 150,
+    "exp": 34,
+    "drop": "Tanah Lunak"
+  },
+  {
+    "id": "mon_rascal_rabbit",
+    "name": "Rascal Rabbit",
+    "level": 7,
+    "hp": 190,
+    "exp": 44,
+    "drop": "Wortel"
+  },
+  {
+    "id": "mon_cranky_rooster",
+    "name": "Cranky Rooster",
+    "level": 8,
+    "hp": 230,
+    "exp": 54,
+    "drop": "Bulu Ayam"
+  },
+  {
+    "id": "mon_red_plumber",
+    "name": "Red Plumber",
+    "level": 9,
+    "hp": 260,
+    "exp": 62,
+    "drop": "Sayap Kecil"
+  },
+  {
+    "id": "mon_servant_mushroom",
+    "name": "Servant Mushroom",
+    "level": 10,
+    "hp": 320,
+    "exp": 78,
+    "drop": "Spora"
+  },
+  {
+    "id": "mon_treasure_chest",
+    "name": "Treasure Chest",
+    "level": 11,
+    "hp": 380,
+    "exp": 95,
+    "drop": "Koin Kuno"
+  },
+  {
+    "id": "mon_knight_piya",
+    "name": "Knight Piya",
+    "level": 12,
+    "hp": 520,
+    "exp": 130,
+    "drop": "Lencana Piya"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "title_first_steps",
+    "name": "Langkah Pertama",
+    "achievement": "Selesaikan tutorial pertama",
+    "rarity": "Common"
+  },
+  {
+    "id": "title_village_hero",
+    "name": "Pahlawan Desa",
+    "achievement": "Capai Lv.10",
+    "rarity": "Rare"
+  },
+  {
+    "id": "title_city_newcomer",
+    "name": "Pendatang Kota",
+    "achievement": "Pindah ke Kota Lumeria",
+    "rarity": "Rare"
+  },
+  {
+    "id": "title_pet_friend",
+    "name": "Sahabat Pet",
+    "achievement": "Pakai 2 pet",
+    "rarity": "Epic"
+  },
+  {
+    "id": "title_gacha_star",
+    "name": "Bintang Gacha",
+    "achievement": "Lakukan gacha pertama",
+    "rarity": "Epic"
+  }
+]

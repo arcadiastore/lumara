@@ -1,0 +1,26 @@
+[
+  {
+    "id": "buff_atk",
+    "name": "Semangat Tempur",
+    "effect": "ATK +15%",
+    "duration": 30
+  },
+  {
+    "id": "buff_def",
+    "name": "Perisai Lentera",
+    "effect": "DEF +15%",
+    "duration": 30
+  },
+  {
+    "id": "buff_speed",
+    "name": "Langkah Angin",
+    "effect": "Speed +20%",
+    "duration": 20
+  },
+  {
+    "id": "buff_exp",
+    "name": "Berkah Embun",
+    "effect": "EXP +25%",
+    "duration": 60
+  }
+]

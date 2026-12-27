@@ -1,0 +1,44 @@
+[
+  {
+    "id": "job_novice",
+    "name": "Novice",
+    "range": 70,
+    "role": "Basic Attack"
+  },
+  {
+    "id": "job_warrior",
+    "name": "Warrior",
+    "range": 80,
+    "role": "Melee DPS"
+  },
+  {
+    "id": "job_knight",
+    "name": "Knight",
+    "range": 80,
+    "role": "Tank"
+  },
+  {
+    "id": "job_mage",
+    "name": "Mage",
+    "range": 430,
+    "role": "Magic Range"
+  },
+  {
+    "id": "job_assassin",
+    "name": "Assassin",
+    "range": 75,
+    "role": "Melee Crit"
+  },
+  {
+    "id": "job_archer",
+    "name": "Archer",
+    "range": 500,
+    "role": "Physical Range"
+  },
+  {
+    "id": "job_apostle",
+    "name": "Apostle",
+    "range": 385,
+    "role": "Heal/Support"
+  }
+]

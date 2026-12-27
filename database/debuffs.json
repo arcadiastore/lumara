@@ -1,0 +1,26 @@
+[
+  {
+    "id": "debuff_poison",
+    "name": "Racun",
+    "effect": "HP berkurang berkala",
+    "duration": 10
+  },
+  {
+    "id": "debuff_slow",
+    "name": "Lambat",
+    "effect": "Speed -30%",
+    "duration": 8
+  },
+  {
+    "id": "debuff_burn",
+    "name": "Terbakar",
+    "effect": "Damage api berkala",
+    "duration": 8
+  },
+  {
+    "id": "debuff_stun",
+    "name": "Pusing",
+    "effect": "Tidak bisa bergerak",
+    "duration": 3
+  }
+]

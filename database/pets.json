@@ -1,0 +1,44 @@
+[
+  {
+    "id": "pet_mochi",
+    "name": "Mochi",
+    "role": "Buff ATK",
+    "rarity": "Common"
+  },
+  {
+    "id": "pet_bubu",
+    "name": "Bubu",
+    "role": "Attack",
+    "rarity": "Common"
+  },
+  {
+    "id": "pet_nox",
+    "name": "Nox",
+    "role": "Magic Attack",
+    "rarity": "Rare"
+  },
+  {
+    "id": "pet_lumi",
+    "name": "Lumi",
+    "role": "Heal",
+    "rarity": "Rare"
+  },
+  {
+    "id": "pet_pipit",
+    "name": "Pipit",
+    "role": "Buff Speed/Crit",
+    "rarity": "Epic"
+  },
+  {
+    "id": "pet_golem mini",
+    "name": "Golem Mini",
+    "role": "Buff DEF",
+    "rarity": "Epic"
+  },
+  {
+    "id": "pet_sylph",
+    "name": "Sylph",
+    "role": "Buff EXP/MP",
+    "rarity": "Legendary"
+  }
+]
